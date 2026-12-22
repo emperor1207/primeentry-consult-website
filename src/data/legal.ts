@@ -1,0 +1,46 @@
+/**
+ * Legal page content. These are good-faith plain-language documents written for this site's actual behaviour
+ * (no analytics, no cookies, forms delivered by email, nothing stored in a database).
+ * They should be reviewed by a qualified attorney before launch and updated if the site's behaviour changes.
+ */
+export interface LegalSection { heading: string; paragraphs: string[]; bullets?: string[] }
+
+export const privacyPolicy: LegalSection[] = [
+  { heading: 'Who we are', paragraphs: ['PrimeEntry Consult ("we", "us") is an independent immigration documentation, professional writing, financial modeling and business plan consulting service. This policy explains what personal information we handle through this website and why.'] },
+  { heading: 'Information we collect', paragraphs: ['We collect only what you choose to send us through the consultation request form, the contact form, email, WhatsApp or social media messages.'],
+    bullets: ['Your name and email address', 'The service you are interested in and a brief, non-sensitive project description', 'Your preferred contact method, date, time and time zone for a consultation', 'Any message you write to us'] },
+  { heading: 'Information we ask you NOT to send', paragraphs: ['Please do not submit passport numbers, immigration forms, Social Security numbers, bank or payment card details, medical information or other sensitive identity records through the website forms. The forms reject some obviously sensitive patterns, but you remain responsible for what you send. If we need source documents, we will arrange a suitable channel with you after the scope of work is agreed.'] },
+  { heading: 'How we use your information', paragraphs: ['We use your information only to respond to your request, schedule a consultation, discuss scope and provide the services you ask for. We do not sell your personal information and we do not use it for third-party advertising.'] },
+  { heading: 'How the website forms work', paragraphs: ['When you submit a form, the website sends it to a server function that validates it and forwards it to our business email inbox. We do not store form submissions in a database on this website, and we do not write message contents to server logs.'] },
+  { heading: 'Cookies and analytics', paragraphs: ['This website does not set advertising or tracking cookies and does not use third-party analytics at the time of writing. If that changes, we will update this policy before enabling them.'] },
+  { heading: 'Service providers', paragraphs: ['The website is hosted on Netlify, which processes standard technical data such as IP addresses to deliver the site and run the form function. Form messages are delivered through an email provider. If you contact us through WhatsApp, Facebook, Instagram, Threads or Upwork, those platforms handle your messages under their own policies.'] },
+  { heading: 'Retention', paragraphs: ['We keep correspondence only as long as needed to respond to you and to deliver any agreed services, and for any period required by law. You may ask us to delete correspondence we are not required to keep.'] },
+  { heading: 'Your choices', paragraphs: ['You may ask what personal information we hold about you, request correction or deletion, or ask us to stop contacting you by writing to us at the email address on the Contact page. Depending on where you live, you may have additional rights under local law.'] },
+  { heading: 'Security', paragraphs: ['We use reasonable technical and organizational measures, including encrypted connections, input validation and anti-spam checks. No online transmission is completely secure, so please avoid sending sensitive records through the website.'] },
+  { heading: 'Children', paragraphs: ['This website is intended for adults. We do not knowingly collect information from children.'] },
+  { heading: 'Changes', paragraphs: ['We may update this policy. The date at the top of the page shows when it was last changed.'] },
+];
+
+export const termsOfService: LegalSection[] = [
+  { heading: 'Acceptance', paragraphs: ['By using this website you agree to these terms. If you do not agree, please do not use the website.'] },
+  { heading: 'Nature of our services', paragraphs: ['PrimeEntry Consult is an independent document preparation, documentation consulting and business-plan writing service. We are not a law firm and our staff are not acting as attorneys. We do not provide legal advice, determine eligibility, interpret regulations, recommend legal strategy or represent clients before any government agency.'] },
+  { heading: 'No attorney-client relationship', paragraphs: ['Using this website, contacting us or engaging our services does not create an attorney-client relationship. Nothing on this website is legal advice.'] },
+  { heading: 'No guarantee of outcomes', paragraphs: ['We do not guarantee approval of any application, petition, visa or business outcome. Historical figures on this website describe past portfolio results reported by us and do not predict future results. Government decisions are made solely by the relevant authorities.'] },
+  { heading: 'Client responsibilities', paragraphs: ['You are responsible for the accuracy and completeness of the information and documents you provide, for reviewing every document before use, for deciding what to file, for meeting all deadlines, and for obtaining legal advice where needed. We rely on the information you supply and will not knowingly create false statements, credentials or signatures.'] },
+  { heading: 'Engagements and fees', paragraphs: ['Specific services, deliverables, fees, timelines and revisions are set out in a written agreement before work starts. A consultation request is not a booking or an engagement until we confirm it in writing.'] },
+  { heading: 'Intellectual property', paragraphs: ['Website content, design and sample previews belong to PrimeEntry Consult or its licensors. Sample previews are redacted and watermarked for illustration only and may not be copied, redistributed or reused. Documents prepared for you are for your use in connection with the purpose agreed.'] },
+  { heading: 'Confidentiality', paragraphs: ['We treat client information as confidential and use it only to provide the agreed services, except where disclosure is required by law.'] },
+  { heading: 'Limitation of liability', paragraphs: ['To the fullest extent permitted by law, PrimeEntry Consult is not liable for indirect or consequential losses arising from use of the website or from decisions made by government authorities. Nothing in these terms excludes liability that cannot be excluded by law.'] },
+  { heading: 'Third-party links', paragraphs: ['This website links to third-party platforms such as WhatsApp, Facebook, Instagram, Threads and Upwork. We do not control those platforms and are not responsible for their content or policies.'] },
+  { heading: 'Changes and governing law', paragraphs: ['We may update these terms from time to time. Governing law and venue will be stated in your service agreement.'] },
+];
+
+export const legalDisclaimer: LegalSection[] = [
+  { heading: 'Not a law firm', paragraphs: ['PrimeEntry Consult is an independent document preparation, documentation consulting, business plan writing and business plan consulting brand. It is not a law firm and is not affiliated with any government agency, including U.S. Citizenship and Immigration Services (USCIS), the Department of Homeland Security or the Department of State.'] },
+  { heading: 'No legal advice', paragraphs: ['Content on this website is for general information. It is not legal advice and should not be relied on as such. We do not advise on which visa or immigration category to choose, whether you qualify, how to respond to government notices as a matter of law, or what legal strategy to use.'] },
+  { heading: 'What we can do', paragraphs: ['We can prepare and organize written materials from facts and records you provide: statements, plans, financial projections, research summaries, exhibit indexes, evidence inventories and drafts of support letters for signers to review. You are responsible for reviewing every document for accuracy.'] },
+  { heading: 'What we cannot do', paragraphs: ['Legal briefs, regulatory interpretation, legal rebuttals, eligibility determinations and immigration representation are outside our scope. If you need any of these, consult a licensed attorney or accredited representative.'] },
+  { heading: 'Outcomes', paragraphs: ['Document preparation does not guarantee approval, a particular decision or a particular result. Statistics and examples are historical and reported by PrimeEntry Consult; they do not predict outcomes in your case.'] },
+  { heading: 'Samples and testimonials', paragraphs: ['Sample documents are redacted, watermarked excerpts shown for illustration. Testimonials reflect individual clients\u2019 own experiences with our services and are not a promise of any outcome.'] },
+  { heading: 'Accuracy of information', paragraphs: ['Immigration rules and government processes change. Always verify requirements against current official sources and with a licensed professional before acting.'] },
+];

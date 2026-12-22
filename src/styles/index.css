@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-white font-sans text-ink antialiased; font-feature-settings: 'cv11', 'ss01'; text-rendering: optimizeLegibility; }
+  h1, h2, h3, h4 { @apply font-serif text-navy; letter-spacing: -0.01em; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  :focus-visible { @apply outline-none ring-2 ring-gold-500 ring-offset-2 ring-offset-white rounded-sm; }
+  .on-dark :focus-visible, .on-dark:focus-visible { @apply ring-offset-navy; }
+  ::selection { background: #D9C08D; color: #101D31; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10; }
+  .section-y { @apply py-16 sm:py-20 lg:py-28; }
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.2em] text-gold-700; }
+  .on-dark .eyebrow, .eyebrow-dark { @apply text-gold-300; }
+  .h-display { @apply font-serif text-4xl font-semibold leading-[1.08] sm:text-5xl lg:text-[3.6rem]; }
+  .h-section { @apply font-serif text-3xl font-semibold leading-tight sm:text-4xl; }
+  .lead { @apply text-lg leading-relaxed text-ink/80; }
+  .on-dark .lead { @apply text-white/80; }
+
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-6 py-3.5 text-[0.95rem] font-semibold transition duration-200 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60; }
+  .btn-primary { @apply bg-gold text-navy shadow-sm hover:bg-gold-400 hover:shadow-md active:translate-y-px; }
+  .btn-secondary { @apply border border-navy/25 bg-white text-navy hover:border-navy hover:bg-navy hover:text-white; }
+  .btn-dark { @apply bg-navy text-white hover:bg-navy-700; }
+  .btn-light { @apply border border-white/35 bg-white/5 text-white backdrop-blur hover:border-white hover:bg-white hover:text-navy; }
+  .btn-sm { @apply px-4 py-2.5 text-sm; }
+
+  .card { @apply rounded-xl border border-navy/10 bg-white shadow-card transition duration-300; }
+  .card-hover { @apply hover:-translate-y-1 hover:border-gold/50 hover:shadow-lift; }
+  .link-arrow { @apply inline-flex items-center gap-1.5 font-semibold text-navy transition hover:gap-2.5 hover:text-gold-700; }
+  .prose-pe p { @apply mb-4 leading-relaxed text-ink/85; }
+  .prose-pe h2 { @apply mb-3 mt-10 text-2xl font-semibold; }
+  .gold-rule { @apply h-px w-16 bg-gold; }
+  .pattern-grid { background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px); background-size: 56px 56px; }
+  .field-input { @apply block w-full rounded-md border border-navy/25 bg-white px-4 py-3 text-base text-ink shadow-sm placeholder:text-ink/45 focus:border-gold-600 focus:outline-none focus:ring-2 focus:ring-gold-500/50; }
+  .field-input[aria-invalid='true'] { @apply border-red-700 focus:ring-red-600/30; }
+}
+
+/* Scroll reveal: content is always visible without JavaScript. */
+.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0ms); }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; transition: none; } }
+
+/* Sample previews: discourage casual copying (a determined person can still screenshot; images are redacted + watermarked). */
+.sample-image { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-user-drag: none; }
+@media print { .no-print, .sample-viewer { display: none !important; } }
+
+.accordion-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s ease; }
+.accordion-panel[data-open='true'] { grid-template-rows: 1fr; }
+.accordion-panel > div { overflow: hidden; }

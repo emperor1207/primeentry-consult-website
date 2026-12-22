@@ -1,0 +1,13 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+.netlify
+*.local
+.DS_Store
+npm-debug.log*
+node_modules/.tmp
+
+# Original client PDFs used to build sample previews. NEVER commit or deploy these.
+tools/source-pdfs
